@@ -209,3 +209,4 @@ button{font-family:inherit}
 .layer-foot{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;justify-content:center}
 .layer-more{font-weight:700;color:#061B35;font-size:15px}
 @media (max-width:600px){.layer-tabs{gap:8px}.layer-tab{padding:12px 6px}.lt-name{font-size:13px}.lt-who{font-size:10px;text-align:center}.lt-ic{width:36px;height:36px}.lp-left,.lp-right{padding:20px}}
+.layer-msg{text-align:center;color:#061B35;font-weight:700;font-size:15px;line-height:1.8}
