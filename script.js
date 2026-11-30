@@ -75,6 +75,31 @@ document.querySelectorAll('.layer-tab').forEach((tab) => tab.addEventListener('c
   document.querySelectorAll('.layer-panel').forEach((p) => { p.hidden = p.dataset.panel !== tab.dataset.layer; });
 }));
 
+// ▼ 最初の問い：本音で、今、何％実現できると思っていますか？
+const honneRange = document.getElementById('honne-range');
+const honneOut = document.getElementById('honne-out');
+const honneRes = document.getElementById('honne-result');
+if (honneRange) {
+  honneRange.addEventListener('input', () => { honneOut.textContent = honneRange.value; });
+  document.getElementById('honne-btn').addEventListener('click', () => {
+    const v = Number(honneRange.value);
+    const gap = 100 - v;
+    let big; let sub;
+    if (v >= 100) {
+      big = '100%。その確信を、あなたの「当たり前」にし続けることが、次のテーマです。';
+      sub = '人は、いつもの場所へ戻ろうとする生き物です。100%を一時の気合いで終わらせず、ゾウ（無意識）ごと100%に置き続ける。その状態づくりを一緒にやります。';
+    } else {
+      big = `あなたの本音は、${v}%。<br>理想との差は、${gap}%です。`;
+      sub = (v >= 40 && v <= 60 ? '実は、多くの人がこのあたりです。' : '') + '最初に聞くと、ほとんどの人は「100%」と答えます。でも静かに心に聞くと、40〜50%になる。人は、自分が本音で「できる」と信じている分しか、現実にしません。その差をつくっているのは、ゾウ（無意識の信念）です。そして、その差が生まれている場所は、人によって違う。だから、既製品ではなく、あなた専用のプランが必要なんです。';
+    }
+    honneRes.innerHTML = `<p class="hr-big">${big}</p>
+<div class="honne-gap"><span>いま ${v}%</span><span class="honne-bar"><i style="width:${v}%"></i></span><span>100%</span></div>
+<p class="hr-sub">${sub}</p>
+<div class="hr-links"><a href="#builder">あなた専用のプランを見てみる ↓</a><a href="#premise" class="ghost">なぜ差が生まれるのか ↓</a></div>`;
+    honneRes.hidden = false;
+  });
+}
+
 function applyLinks(root) {
   if (LINE_URL) root.querySelectorAll('[data-line]').forEach((a) => { a.href = LINE_URL; a.target = '_blank'; a.rel = 'noopener'; });
   if (SEMINAR_URL) root.querySelectorAll('[data-seminar]').forEach((a) => { a.href = SEMINAR_URL; a.target = '_blank'; a.rel = 'noopener'; });
