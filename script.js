@@ -69,6 +69,12 @@ function renderPlan() {
 document.querySelectorAll('#type-row [data-type]').forEach((b) => b.addEventListener('click', () => { pick.type = b.dataset.type; renderPlan(); }));
 document.querySelectorAll('#area-row [data-area]').forEach((b) => b.addEventListener('click', () => { pick.area = b.dataset.area; renderPlan(); }));
 
+// ▼ ファーストビュー：今、悩んでいるのはどれ？（個人／チーム／組織）
+document.querySelectorAll('.layer-tab').forEach((tab) => tab.addEventListener('click', () => {
+  document.querySelectorAll('.layer-tab').forEach((t) => t.setAttribute('aria-selected', String(t === tab)));
+  document.querySelectorAll('.layer-panel').forEach((p) => { p.hidden = p.dataset.panel !== tab.dataset.layer; });
+}));
+
 function applyLinks(root) {
   if (LINE_URL) root.querySelectorAll('[data-line]').forEach((a) => { a.href = LINE_URL; a.target = '_blank'; a.rel = 'noopener'; });
   if (SEMINAR_URL) root.querySelectorAll('[data-seminar]').forEach((a) => { a.href = SEMINAR_URL; a.target = '_blank'; a.rel = 'noopener'; });
