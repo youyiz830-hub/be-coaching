@@ -106,3 +106,9 @@ function applyLinks(root) {
 }
 applyLinks(document);
 renderPlan();
+
+// ファーストビューの「悩み→解決」から、該当タブを開く
+document.querySelectorAll('.hero-pairs .hp').forEach((a) => a.addEventListener('click', () => {
+  const tab = document.querySelector(`.layer-tab[data-layer="${a.dataset.go}"]`);
+  if (tab) tab.click();
+}));
