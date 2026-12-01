@@ -217,3 +217,25 @@ header .head-btn[data-line]::after{background:linear-gradient(100deg,transparent
 .stance-photo{background:linear-gradient(180deg,rgba(21,19,15,.93) 0%,rgba(21,19,15,.8) 45%,rgba(21,19,15,.95) 100%),url(photo-together.jpg) center 30%/cover no-repeat!important}
 .contact-lux>div{background:linear-gradient(180deg,rgba(21,19,15,.68),rgba(21,19,15,.9)),url(photo-hall.jpg) center 35%/cover no-repeat!important}
 .seminar-band img{object-position:center 40%}
+
+/* ---------- セミナー日程（申し込みリンク） ---------- */
+.ev-list{display:flex;flex-direction:column;gap:10px;list-style:none;padding:0;margin:0}
+.ev-list li{padding:0!important;border:0!important;display:block!important}
+.ev{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;text-decoration:none;padding:16px 18px;border:1px solid rgba(232,211,166,.28);border-radius:6px;background:rgba(255,255,255,.03);transition:border-color .2s,background .2s,transform .2s}
+.ev:hover{border-color:var(--gold-l);background:rgba(232,211,166,.08);transform:translateY(-1px)}
+.ev-date{font-family:var(--num);font-size:30px;font-weight:600;color:var(--gold-l);line-height:1;white-space:nowrap}
+.ev-date small{font-family:'Noto Sans JP',sans-serif;font-size:12px;margin-left:2px}
+.ev-body{display:flex;flex-direction:column;gap:4px}
+.ev-body b{color:#fff;font-size:15px;line-height:1.5}
+.ev-body span{color:#CFC6B6;font-size:12px}
+.ev-go{font-size:13px;font-weight:700;color:var(--ink);background:var(--gold-grad);padding:9px 14px;border-radius:3px;white-space:nowrap;position:relative;overflow:hidden}
+.ev-go::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);animation:shine 3.6s ease-in-out infinite}
+@media (max-width:560px){.ev{grid-template-columns:auto 1fr;}.ev-go{grid-column:1/-1;text-align:center}}
+/* 日程へ移動したときに光らせる */
+.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,100%{box-shadow:0 26px 50px rgba(26,23,18,.2)}30%{box-shadow:0 0 0 4px rgba(217,184,119,.9),0 26px 50px rgba(26,23,18,.2)}}
+.ev-list .ev-date{font-size:30px!important;color:var(--gold-l)!important;font-weight:600!important}
+.ev-list .ev-date small{font-size:12px!important;color:var(--gold-l)!important}
+.ev-list .ev-body span{font-size:12px!important;color:#CFC6B6!important;font-weight:500!important}
+.ev-list .ev-body b{font-size:15px!important;color:#fff!important}
+.ev-list .ev-go{color:var(--ink)!important;font-size:13px!important;font-weight:700!important}

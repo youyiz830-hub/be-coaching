@@ -96,3 +96,12 @@
     addEventListener('scroll', upd, { passive: true }); upd();
   }
 })();
+
+// セミナーボタン → 日程一覧へスクロールして光らせる
+document.querySelectorAll('[data-to-schedule]').forEach((a) => a.addEventListener('click', (e) => {
+  const t = document.getElementById('schedule'); if (!t) return;
+  e.preventDefault();
+  const box = t.parentElement;
+  box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  box.classList.remove('flash'); void box.offsetWidth; box.classList.add('flash');
+}));

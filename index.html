@@ -24,7 +24,7 @@
 <div style="display:flex;flex-direction:column;line-height:1.15"><span style="font-weight:900;font-size:23px;color:#15130F;letter-spacing:.02em;white-space:nowrap">Be-Buddy</span><span class="hide-sp" style="font-size:11px;color:#655D51">人材支援サービス</span></div>
 <nav class="hide-sp" style="display:flex;gap:22px;font-size:14px;font-weight:700"><a href="#premise" style="text-decoration:none;color:#2E2A23">考え方</a><a href="#stance" style="text-decoration:none;color:#2E2A23">向き合い方</a><a href="#plan" style="text-decoration:none;color:#2E2A23">プラン</a><a href="#service" style="text-decoration:none;color:#2E2A23">サービス</a><a href="#story" style="text-decoration:none;color:#2E2A23">変化の事例</a><a href="#team" style="text-decoration:none;color:#2E2A23">チーム</a></nav>
 <div style="display:flex;gap:8px;align-items:center">
-<a href="#seminar" data-seminar class="btn-seminar head-btn hide-xs">セミナーに参加する</a>
+<a href="#schedule" data-to-schedule class="btn-seminar head-btn hide-xs">セミナーに参加する</a>
 <a href="#contact" data-line class="head-btn" style="background:#15130F;color:#E8D3A6;text-decoration:none;font-weight:700;border-radius:999px;border:1px solid rgba(185,130,43,.7);box-shadow:0 7px 16px rgba(26,23,18,.18);white-space:nowrap">【無料】LINEで相談</a>
 </div>
 </header>
@@ -55,7 +55,7 @@
 <p class="hero-sign">その違和感は、<span class="ib">今と未来が、まだつながっていないサインです。</span></p>
 <div style="display:flex;flex-direction:column;gap:12px;padding-top:4px">
 <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
-<a href="#seminar" data-seminar class="btn-seminar" style="font-size:15px;padding:16px 20px">まずは、セミナーで体感する →</a>
+<a href="#schedule" data-to-schedule class="btn-seminar" style="font-size:15px;padding:16px 20px">まずは、セミナーで体感する →</a>
 <a href="#contact" data-line class="cta3d" style="font-size:15px;padding:16px 20px">【無料】LINEで個別に話す ↗</a>
 </div>
 <p style="font-size:13px;color:#655D51">話を聞いてから決めたい人はセミナーへ。もう話したいことがある人は、個別相談へ。</p>
@@ -283,14 +283,15 @@
 <p style="font-size:14px;color:#655D51;border-top:1px solid #EEE8DC;padding-top:16px">少人数で、一人ひとりと向き合える人数だけで開催しています。</p>
 </div>
 <div style="background:linear-gradient(145deg,#15130F,#24201A);border-radius:20px;padding:34px 32px;display:flex;flex-direction:column;gap:18px;box-shadow:0 26px 50px rgba(26,23,18,.2)">
-<p style="font-size:12px;font-weight:700;letter-spacing:.14em;color:#E8D3A6">開催予定</p>
-<!-- ▼▼ セミナー日程：ここを書き換えてください（1行＝1日程） ▼▼ -->
-<ul class="schedule">
-<li><b>12/5（土）13:30〜16:30</b><span>福岡（会場開催）</span></li>
+<p id="schedule" style="font-size:12px;font-weight:700;letter-spacing:.14em;color:#E8D3A6">開催予定｜日程を選んでください</p>
+<!-- ▼▼ セミナー日程：ここを書き換えてください（1行＝1日程。href に申し込みページのURL） ▼▼ -->
+<ul class="schedule ev-list">
+<li><a class="ev" href="https://peatix.com/event/5300841" target="_blank" rel="noopener"><span class="ev-date">12/27<small>（日）</small></span><span class="ev-body"><b>GOAL世界を、確実に現実にする方法</b><span>オンライン開催｜すでにコーチ・メンターとして活動する方へ</span></span><span class="ev-go">申し込む ↗</span></a></li>
+<li><a class="ev" href="https://peatix.com/event/5301800" target="_blank" rel="noopener"><span class="ev-date">1/13<small>（水）</small></span><span class="ev-body"><b>新春セミナー｜理想の人生を、確実に現実にする方法</b><span>2027年に、一歩踏み出したい方へ</span></span><span class="ev-go">申し込む ↗</span></a></li>
+<li><a class="ev" href="https://seminar-lp-eight.vercel.app/offline.html?v=3" target="_blank" rel="noopener"><span class="ev-date">12/5<small>（土）</small></span><span class="ev-body"><b>13:30〜16:30</b><span>福岡（会場開催）</span></span><span class="ev-go">詳細 ↗</span></a></li>
 </ul>
 <!-- ▲▲ セミナー日程ここまで ▲▲ -->
-<p style="font-size:13px;color:#D9D0C0">少人数・参加型（10名限定）／懇親会あり<br>詳しい内容と申し込みは、セミナーのページからどうぞ。</p>
-<a href="#seminar" data-seminar class="btn-seminar on-dark" style="align-self:flex-start;font-size:16px;padding:16px 30px;margin-top:auto">セミナーの詳細・申し込みはこちら ↗</a>
+<p style="font-size:13px;color:#D9D0C0">日程を選ぶと、申し込みページ（Peatix）が開きます。</p>
 </div>
 </div>
 </div>
@@ -411,7 +412,7 @@
 <div style="background:rgba(255,255,255,.05);border:1px solid rgba(243,213,154,.3);border-radius:22px;padding:30px 26px;display:flex;flex-direction:column;gap:14px;align-items:center">
 <p style="font-size:13px;color:#E8D3A6;font-weight:700">まずは体感したい人へ</p>
 <p style="color:#fff;font-weight:900;font-size:18px">少人数・参加型のセミナー</p>
-<a href="#seminar" data-seminar class="btn-seminar on-dark" style="font-size:16px;padding:16px 30px;margin-top:auto">セミナーに参加する</a>
+<a href="#schedule" data-to-schedule class="btn-seminar on-dark" style="font-size:16px;padding:16px 30px;margin-top:auto">セミナーに参加する</a>
 </div>
 <div style="background:rgba(255,255,255,.05);border:1px solid rgba(243,213,154,.3);border-radius:22px;padding:30px 26px;display:flex;flex-direction:column;gap:14px;align-items:center">
 <p style="font-size:13px;color:#E8D3A6;font-weight:700">もう話したい人へ</p>
@@ -433,6 +434,6 @@
 </footer>
 
 </div>
-<div class="float-cta" id="float-cta"><a href="#seminar" data-seminar class="btn-seminar">セミナー</a><a href="#contact" data-line class="cta3d">【無料】LINEで相談 ↗</a></div>
+<div class="float-cta" id="float-cta"><a href="#schedule" data-to-schedule class="btn-seminar">セミナー</a><a href="#contact" data-line class="cta3d">【無料】LINEで相談 ↗</a></div>
 </body>
 </html>
