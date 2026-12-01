@@ -194,3 +194,19 @@ header .head-btn[data-line]::after{background:linear-gradient(100deg,transparent
 }
 .float-cta{font-family:'Noto Sans JP',sans-serif}
 @media (max-width:900px){.hero-inner{padding-top:20px!important}}
+
+/* ---------- ファーストビュー：写真を背景に ---------- */
+.hero-lux.has-bg{position:relative;overflow:hidden;background:var(--ivory)}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{position:absolute;top:0;right:0;height:100%;width:72%;object-fit:cover;object-position:62% 22%;animation:kb2 20s ease-in-out infinite alternate;transform-origin:70% 30%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,var(--ivory) 0%,var(--ivory) 30%,rgba(247,243,236,.86) 42%,rgba(247,243,236,.25) 60%,rgba(247,243,236,0) 72%),
+  linear-gradient(0deg,var(--ivory) 0%,rgba(247,243,236,0) 22%)}
+@keyframes kb2{from{transform:scale(1)}to{transform:scale(1.06)}}
+.has-bg .hero-inner{position:relative;z-index:1;grid-template-columns:minmax(0,620px)!important;min-height:min(92svh,860px);align-content:center}
+@media (max-width:900px){
+  .hero-bg img{width:100%;height:min(112vw,540px);object-position:50% 0%}
+  .hero-bg::after{background:linear-gradient(0deg,var(--ivory) 0%,var(--ivory) calc(100% - min(112vw,540px)),rgba(247,243,236,.7) calc(100% - min(112vw,540px) + 70px),rgba(247,243,236,0) calc(100% - min(112vw,540px) + 190px))}
+  .has-bg .hero-inner{min-height:0;padding-top:calc(min(112vw,540px) - 110px)!important}
+}
+@media (prefers-reduced-motion:reduce){.hero-bg img{animation:none}}
