@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="lux.css">
 <script src="script.js" defer></script>
+<script src="motion.js" defer></script>
 </head>
 <body>
 <div style="font-family:'Noto Sans JP',sans-serif;color:#1F1C17;background:#F7F3EC;line-height:1.85;font-size:16px;overflow:hidden">
@@ -33,12 +34,24 @@
 <div class="sec hero-inner">
 <div class="hero-copy" style="display:flex;flex-direction:column;gap:24px">
 <p class="hero-lead">あなたのためだけに設計する、人材支援サービス</p>
-<h1 class="serif" style="font-weight:900;line-height:1.5;color:#15130F;letter-spacing:.02em">このままの延長線に、<br>あなたが<span class="gold">望む未来</span>は<br>ありますか？</h1>
-<div class="hero-pairs">
-<a href="#layer" class="hp" data-go="self"><span class="hp-who">会社員・個人の方</span><span class="hp-worry">強みも、やりたいことも、分からない</span><span class="hp-arrow" aria-hidden="true">→</span><span class="hp-goal">強みを活かして、自分で決めた道を進める</span></a>
-<a href="#layer" class="hp" data-go="leader"><span class="hp-who">マネージャー・リーダーの方</span><span class="hp-worry">任せられず、自分で抱え込んでしまう</span><span class="hp-arrow" aria-hidden="true">→</span><span class="hp-goal">人の可能性を引き出し、チームで成果を出せる</span></a>
-<a href="#layer" class="hp" data-go="org"><span class="hp-who">経営者の方</span><span class="hp-worry">結局、自分がいないと回らない</span><span class="hp-arrow" aria-hidden="true">→</span><span class="hp-goal">人が育ち、仕組みで伸びる組織へ</span></a>
+<h1 class="serif split" style="font-weight:900;line-height:1.5;color:#15130F;letter-spacing:.02em">今の延長線上に、<br>あなたが<span class="gold">望む未来</span>は<br>ありますか？</h1>
+<div class="hero-feel">
+<p>毎日、ちゃんとやっている。<span class="ib">なのに、どこか<b>息苦しい</b>。</span></p>
+<p>不満はない。<span class="ib">でも、何かが<b>物足りない</b>。</span></p>
 </div>
+<div class="gap-viz" aria-hidden="true">
+<svg viewBox="0 0 520 170">
+<path class="gv-now" d="M40 118 L470 118"/>
+<path class="gv-ideal" d="M40 118 C 200 118, 300 40, 470 34"/>
+<circle class="gv-dot" cx="40" cy="118" r="7"/>
+<circle class="gv-end1" cx="470" cy="118" r="5"/>
+<circle class="gv-end2" cx="470" cy="34" r="8"/>
+<text class="gv-t" x="40" y="152" text-anchor="middle">今</text>
+<text class="gv-t2" x="470" y="146" text-anchor="end">このままの延長線</text>
+<text class="gv-t3" x="470" y="16" text-anchor="end">あなたが望む未来</text>
+</svg>
+</div>
+<p class="hero-sign">その違和感は、<span class="ib">今と未来が、まだつながっていないサインです。</span></p>
 <div style="display:flex;flex-direction:column;gap:12px;padding-top:4px">
 <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
 <a href="#seminar" data-seminar class="btn-seminar" style="font-size:15px;padding:16px 20px">まずは、セミナーで体感する →</a>
@@ -47,14 +60,14 @@
 <p style="font-size:13px;color:#655D51">話を聞いてから決めたい人はセミナーへ。もう話したいことがある人は、個別相談へ。</p>
 </div>
 </div>
-<figure class="hero-photo"><img src="photo-speaker.jpg" alt="セミナーで話す代表"></figure>
+<figure class="hero-photo kb"><img src="photo-speaker.jpg" alt="セミナーで話す代表"></figure>
 </div>
 </section>
 
 <section class="after-hero">
 <div class="sec" style="padding-top:20px;padding-bottom:100px;display:flex;flex-direction:column;gap:56px">
 <div class="layer-box" id="layer">
-<div style="text-align:center;display:flex;flex-direction:column;gap:6px"><p style="font-size:14px;color:#655D51;font-weight:700">ちゃんと生きてる。なのに、どこか苦しい。</p><p class="layer-q serif">今、悩んでいるのはどれですか？</p></div>
+<div style="text-align:center;display:flex;flex-direction:column;gap:6px"><p style="font-size:14px;color:#655D51;font-weight:700">いちばん近いものを、選んでください。</p><p class="layer-q serif">今、悩んでいるのはどれですか？</p></div>
 <div class="layer-tabs" role="tablist" aria-label="悩みのジャンル">
 <button type="button" class="layer-tab" role="tab" data-layer="self" aria-selected="true"><span class="lt-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><span class="lt-name">自分自身のこと</span><span class="lt-who">会社員・個人で働く方</span></button>
 <button type="button" class="layer-tab" role="tab" data-layer="leader" aria-selected="false"><span class="lt-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5M15 15c3 0 5 1.8 5.5 4.5"/></svg></span><span class="lt-name">チームのこと</span><span class="lt-who">マネージャー・リーダーの方</span></button>
@@ -109,36 +122,12 @@
 </div>
 </section>
 
-<section id="honne" style="background:#fff">
-<div class="sec" style="display:flex;flex-direction:column;gap:34px;align-items:center;text-align:center;max-width:900px">
-<p class="eyebrow">最初の問い</p>
-<h2 class="h2 serif"><span class="ib">叶えたい未来を、</span><span class="ib">本音で、</span><br><span class="ib">今、何%実現できると</span><span class="ib">思っていますか？</span></h2>
-<p style="color:#655D51">かっこつけなくて大丈夫です。誰にも見せません。<br>目を閉じて、静かに自分の心に聞いてみてください。</p>
-<div class="honne-box">
-<label for="honne-range" class="honne-num"><span id="honne-out">50</span><small>%</small></label>
-<input type="range" id="honne-range" min="0" max="100" step="5" value="50" aria-label="本音で、何%実現できると思うか">
-<div class="honne-scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
-<button type="button" id="honne-btn" class="cta3d" style="font-size:16px;padding:15px 34px;border:0;cursor:pointer;font-family:inherit">この数字で答える</button>
-</div>
-<div id="honne-result" class="honne-result" aria-live="polite" hidden></div>
-</div>
-</section>
-
 <section id="premise" style="background:linear-gradient(180deg,#F1EBDF 0%,#EEE8DC 100%)">
 <div class="sec" style="display:flex;flex-direction:column;gap:48px;align-items:center">
 <div style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center">
 <p class="eyebrow">僕らの考え方</p>
-<h2 class="h2"><span class="ib">足りないのは、</span><span class="ib">行動じゃない。</span><br><span class="ib">行動の手前にある</span><span class="ib"><span class="mark">「信念」</span>だ。</span></h2>
-<p style="max-width:700px;color:#655D51">結果は、いつもこの順番でつくられています。<br>そして、いちばん最初の「信念・価値観」は、ほとんどが無意識（ゾウ）の中にある。</p>
-</div>
-<div class="zou-wrap">
-<figure class="zou">
-<img src="zou.svg" alt="大きなゾウ（無意識）は左へ、背中の小さなノミ（意識）は右へ進もうとしているイラスト">
-<figcaption>
-<span class="zou-tag flea"><b>ノミ</b>＝意識 1%<small>「変わりたい」「やるぞ」</small></span>
-<span class="zou-tag ele"><b>ゾウ</b>＝無意識 99%<small>「いつもの場所が安心」</small></span>
-</figcaption>
-</figure>
+<h2 class="split h2"><span class="ib">足りないのは、</span><span class="ib">行動じゃない。</span><br><span class="ib">行動の手前にある</span><span class="ib"><span class="mark">「信念」</span>だ。</span></h2>
+<p style="max-width:700px;color:#655D51">結果は、いつもこの順番でつくられています。<br>そして、いちばん最初の「信念・価値観」は、ほとんどが無意識の中にある。</p>
 </div>
 <div class="flow4">
 <div class="f4 deep"><p class="f4-n">1</p><p class="f4-t">信念・価値観</p><p class="f4-d">自分が、何を当たり前だと信じているか</p></div>
@@ -149,7 +138,7 @@
 <span class="f4-arrow" aria-hidden="true">→</span>
 <div class="f4"><p class="f4-n">4</p><p class="f4-t">結果</p><p class="f4-d">動いた分だけ、現実になる</p></div>
 </div>
-<div class="f4-band" aria-hidden="true"><span class="b-deep">無意識（ゾウ）── 自分では見えにくい</span><span class="b-light">目に見える ── 多くの人が変えようとするところ</span></div>
+<div class="f4-band" aria-hidden="true"><span class="b-deep">無意識 ── 自分では見えにくい</span><span class="b-light">目に見える ── 多くの人が変えようとするところ</span></div>
 
 <div style="max-width:700px;display:flex;flex-direction:column;gap:20px;align-items:center;text-align:center">
 <p class="serif" style="font-size:clamp(20px,2.4vw,28px);font-weight:900;color:#15130F;line-height:1.7">行動だけ変えても、<br>信念が変わらなければ、<span class="gold">結果は変わらない。</span></p>
@@ -162,7 +151,7 @@
 <div class="sec" style="display:flex;flex-direction:column;gap:40px">
 <div style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center">
 <p class="eyebrow">オーダーメイドの理由</p>
-<h2 class="h2">止まっている場所は、<br>人によって違う。</h2>
+<h2 class="split h2">止まっている場所は、<br>人によって違う。</h2>
 <p class="serif" style="font-size:clamp(17px,1.9vw,22px);font-weight:900;color:#15130F;line-height:1.8">だから、決まったカリキュラムは渡しません。<br>あなたが止まっている場所から、始めます。</p>
 </div>
 <div class="builder" id="builder">
@@ -193,7 +182,7 @@
 <div class="sec" style="display:flex;flex-direction:column;gap:44px">
 <div style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center">
 <p class="eyebrow">提供しているサービス</p>
-<h2 class="h2">一人の会社員から、<br>経営者・組織まで。</h2>
+<h2 class="split h2">一人の会社員から、<br>経営者・組織まで。</h2>
 <p style="max-width:660px;color:#655D51">どのサービスも、中身は同じ「人が変わる仕組み」から。相手と目的に合わせて、関わり方を変えています。</p>
 </div>
 <div class="svc-base">
@@ -219,7 +208,7 @@
 <div class="sec" style="display:flex;flex-direction:column;gap:56px;position:relative">
 <div style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center">
 <p class="eyebrow" style="color:#E8D3A6">僕らの向き合い方</p>
-<h2 class="h2 serif" style="color:#fff">僕らが、決めていること。</h2>
+<h2 class="split h2 serif" style="color:#fff">僕らが、決めていること。</h2>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
 <div style="background:rgba(255,255,255,.04);border:1px solid rgba(243,213,154,.3);border-radius:22px;padding:34px 30px;display:flex;flex-direction:column;gap:14px"><p class="gold serif" style="font-size:56px;font-weight:900;line-height:1">01</p><h3 style="font-size:21px;font-weight:900;line-height:1.6">期待はしない。<br>信じ切る。</h3><p style="color:#D9D0C0;font-size:15px">期待は、相手に結果を預けること。信じるは、こちらが覚悟すること。あなたの過去も、今の状態も、ジャッジしません。</p></div>
@@ -233,7 +222,7 @@
 <div class="sec" style="display:flex;flex-direction:column;gap:44px">
 <div style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center">
 <p class="eyebrow">あなたのプラン</p>
-<h2 class="h2">あなたの人生に、<br>既製品はいらない。</h2>
+<h2 class="split h2">あなたの人生に、<br>既製品はいらない。</h2>
 <p style="max-width:680px;color:#655D51">大切なのは、何を受けるかではなく、どんな状態になれるか。<br>まず自分を知り、それを仕事と人生の成果に変えていく。その道のりを、あなたに合わせて設計します。</p>
 </div>
 
@@ -279,7 +268,7 @@
 <div class="sec" style="display:flex;flex-direction:column;gap:48px">
 <div style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center">
 <p class="eyebrow">セミナーのご案内</p>
-<h2 class="h2">セミナーに興味がある方は、<br>こちらから。</h2>
+<h2 class="split h2">セミナーに興味がある方は、<br>こちらから。</h2>
 <p style="max-width:660px;color:#655D51">いきなり個別に相談するのは、まだ少しハードルが高い。そんな方は、まずセミナーで体感してみてください。</p>
 </div>
 <figure class="seminar-band"><img src="photo-stage.jpg" alt="福岡でのセミナーの様子" loading="lazy"></figure>
@@ -307,62 +296,37 @@
 </div>
 </section>
 
-<section style="background:#F7F3EC">
-<div class="sec" style="display:flex;flex-direction:column;gap:48px">
-<div style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center">
-<p class="eyebrow">ご支援の流れ</p>
-<h2 class="h2">出会ってから、<br>理想が現実になるまで。</h2>
-</div>
-<div style="display:flex;flex-direction:column;gap:14px">
-<p style="text-align:center;font-weight:900;color:#15130F">入口は2つ。</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
-<div class="card" style="padding:22px 26px;display:flex;gap:16px;align-items:center"><span style="flex:0 0 44px;height:44px;border-radius:12px;border:2px solid #15130F;color:#15130F;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px">A</span><div><p style="font-weight:900;color:#15130F">セミナーから始める</p><p style="font-size:14px;color:#655D51">まず体感してから考えたい人へ</p></div></div>
-<div class="card" style="padding:22px 26px;display:flex;gap:16px;align-items:center"><span style="flex:0 0 44px;height:44px;border-radius:12px;background:linear-gradient(110deg,#8C6A35,#E8D3A6,#A8823F);color:#15130F;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px">B</span><div><p style="font-weight:900;color:#15130F">無料相談から始める</p><p style="font-size:14px;color:#655D51">もう話したいことがある人へ</p></div></div>
-</div>
-</div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px;align-items:center">
-<div style="display:flex;flex-direction:column;position:relative">
-<div style="position:absolute;left:21px;top:20px;bottom:60px;width:2px;background:linear-gradient(#A8823F,#E8D3A6)" aria-hidden="true"></div>
-<div style="display:flex;gap:20px;padding:12px 0;position:relative"><span style="flex:0 0 44px;height:44px;border-radius:50%;background:#fff;border:2px solid #A8823F;color:#8C6A35;font-weight:900;display:flex;align-items:center;justify-content:center">01</span><div><h3 style="font-size:18px;font-weight:900;color:#15130F">キックオフ</h3><p style="font-size:14px;color:#655D51">プロコーチと一対一で、今の自分を言葉にする（セミナー前に行います）</p></div></div>
-<div style="display:flex;gap:20px;padding:12px 0;position:relative"><span style="flex:0 0 44px;height:44px;border-radius:50%;background:#fff;border:2px solid #A8823F;color:#8C6A35;font-weight:900;display:flex;align-items:center;justify-content:center">02</span><div><h3 style="font-size:18px;font-weight:900;color:#15130F">セミナー</h3><p style="font-size:14px;color:#655D51">少人数・参加型で、前提に気づく</p></div></div>
-<div style="display:flex;gap:20px;padding:12px 0;position:relative"><span style="flex:0 0 44px;height:44px;border-radius:50%;background:#fff;border:2px solid #A8823F;color:#8C6A35;font-weight:900;display:flex;align-items:center;justify-content:center">03</span><div><h3 style="font-size:18px;font-weight:900;color:#15130F">アフターセッション</h3><p style="font-size:14px;color:#655D51">見えてきた理想を深掘りし、本当にやるのかを確かめる</p></div></div>
-<div style="display:flex;gap:20px;padding:12px 0;position:relative"><span style="flex:0 0 44px;height:44px;border-radius:50%;background:#fff;border:2px solid #A8823F;color:#8C6A35;font-weight:900;display:flex;align-items:center;justify-content:center">04</span><div><h3 style="font-size:18px;font-weight:900;color:#15130F">あなた専用プランのご提案</h3><p style="font-size:14px;color:#655D51">覚悟が決まった人にだけ</p></div></div>
-<div style="display:flex;gap:20px;padding:12px 0;position:relative"><span style="flex:0 0 44px;height:44px;border-radius:50%;background:linear-gradient(110deg,#8C6A35,#E8D3A6,#A8823F);color:#15130F;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px rgba(155,104,29,.35)">05</span><div><h3 style="font-size:18px;font-weight:900;color:#15130F">伴走スタート</h3><p style="font-size:14px;color:#655D51">ここからが本番</p></div></div>
-<p style="font-size:13px;color:#655D51;padding:14px 0 0 64px">無料相談から始めた方は、01〜03を個別相談の中で行い、04へ進みます。</p>
-</div>
-<figure class="photo-frame"><img src="photo-stage.jpg" alt="セミナーで登壇する代表の様子" loading="lazy"><figcaption>福岡でのセミナーの様子</figcaption></figure>
-</div>
-</div>
-</section>
-
 <section id="story" style="background:linear-gradient(180deg,#F1EBDF 0%,#EEE8DC 100%)">
 <div class="sec" style="display:flex;flex-direction:column;gap:56px">
 <div style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center">
 <p class="eyebrow">変化の事例</p>
-<h2 class="h2">「無理だ」が、<br>「やる」に変わった日。</h2>
+<h2 class="split h2">「無理だ」が、<br>「やる」に変わった日。</h2>
 </div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
-<div class="card story">
+<div class="slider" data-slider>
+<div class="slider-track">
+<div class="card story slide">
 <div class="st-q"><span>そのとき言っていたこと</span><p>「自分のキャリアが不安」<br>「具体的な目標がない」</p></div>
 <div class="st-r"><span>崩れた前提</span><p>大きな目標は、自分が持つものじゃない</p></div>
 <div class="st-r"><span>決めたこと</span><p>仲間の前で「80億円規模のプロジェクトのリーダーになる」と宣言した</p></div>
 <div class="st-now"><span class="gold">今</span><p>その場で見つけた8人の仲間と、プロジェクトに向けて動き始めている</p></div>
 <p class="st-who">30代・大手メーカー勤務</p>
 </div>
-<div class="card story">
+<div class="card story slide">
 <div class="st-q"><span>そのとき言っていたこと</span><p>周りの人をお金の面で支えたい。<br>でも、何から始めればいいか分からない</p></div>
 <div class="st-r"><span>崩れた前提</span><p>人に届けるのは、自分が完璧になってから</p></div>
 <div class="st-r"><span>決めたこと</span><p>まず自分が事業で稼ぐことを体現し、その経験を周りに届ける</p></div>
 <div class="st-now"><span class="gold">今</span><p>副業支援とデリバリー教育を組み合わせたプランで、挑戦している</p></div>
 <p class="st-who">金融の道を志す方</p>
 </div>
-<div class="card story">
+<div class="card story slide">
 <div class="st-q"><span>そのとき言っていたこと</span><p>変わりたい気持ちはあるのに、<br>ずっと迷い続けていた</p></div>
 <div class="st-r"><span>崩れた前提</span><p>自分は、変われない人間だ</p></div>
 <div class="st-r"><span>決めたこと</span><p>「過去でいちばん、自分を変えられると思った」と宣言した</p></div>
 <div class="st-now"><span class="gold">今</span><p>ビジネスとマネジメントのプランで、伴走を受けながら歩んでいる</p></div>
 <p class="st-who">福岡セミナー参加者</p>
 </div>
+</div>
+<div class="slider-ui"><button type="button" class="sl-btn sl-prev" aria-label="前の事例">←</button><div class="sl-dots"></div><button type="button" class="sl-btn sl-next" aria-label="次の事例">→</button></div>
 </div>
 </div>
 </section>
@@ -371,19 +335,24 @@
 <div class="sec" style="display:flex;flex-direction:column;gap:48px">
 <div style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center">
 <p class="eyebrow">参加者の声</p>
-<h2 class="h2">終わったあと、<br>みんな同じ顔をしていた。</h2>
+<h2 class="split h2">終わったあと、<br>みんな同じ顔をしていた。</h2>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
-<div style="background:#15130F;border-radius:20px;padding:24px;text-align:center;color:#fff;display:flex;flex-direction:column;justify-content:center"><p style="font-size:13px;color:#E8D3A6;font-weight:700">参加者</p><p style="font-weight:900;font-size:44px;line-height:1.2"><span class="gold">300</span><span style="font-size:18px">名以上</span></p><p style="font-size:12px;color:#D9D0C0">学校・企業・一般で10回以上開催</p></div>
-<div style="background:#15130F;border-radius:20px;padding:24px;text-align:center;color:#fff;display:flex;flex-direction:column;justify-content:center"><p style="font-size:13px;color:#E8D3A6;font-weight:700">「非常に満足」</p><p style="font-weight:900;font-size:44px;line-height:1.2"><span class="gold">98</span><span style="font-size:18px">%</span></p><p style="font-size:12px;color:#D9D0C0">参加者アンケートより</p></div>
-<div style="background:#15130F;border-radius:20px;padding:24px;text-align:center;color:#fff;display:flex;flex-direction:column;justify-content:center"><p style="font-size:13px;color:#E8D3A6;font-weight:700">「大切な人にすすめたい」</p><p style="font-weight:900;font-size:44px;line-height:1.2"><span class="gold">95</span><span style="font-size:18px">%</span></p><p style="font-size:12px;color:#D9D0C0">参加者アンケートより</p></div>
+<div style="background:#15130F;border-radius:20px;padding:24px;text-align:center;color:#fff;display:flex;flex-direction:column;justify-content:center"><p style="font-size:13px;color:#E8D3A6;font-weight:700">参加者</p><p style="font-weight:900;font-size:44px;line-height:1.2"><span class="gold count" data-to="300">300</span><span style="font-size:18px">名以上</span></p><p style="font-size:12px;color:#D9D0C0">学校・企業・一般で10回以上開催</p></div>
+<div style="background:#15130F;border-radius:20px;padding:24px;text-align:center;color:#fff;display:flex;flex-direction:column;justify-content:center"><p style="font-size:13px;color:#E8D3A6;font-weight:700">「非常に満足」</p><p style="font-weight:900;font-size:44px;line-height:1.2"><span class="gold count" data-to="98">98</span><span style="font-size:18px">%</span></p><p style="font-size:12px;color:#D9D0C0">参加者アンケートより</p></div>
+<div style="background:#15130F;border-radius:20px;padding:24px;text-align:center;color:#fff;display:flex;flex-direction:column;justify-content:center"><p style="font-size:13px;color:#E8D3A6;font-weight:700">「大切な人にすすめたい」</p><p style="font-weight:900;font-size:44px;line-height:1.2"><span class="gold count" data-to="95">95</span><span style="font-size:18px">%</span></p><p style="font-size:12px;color:#D9D0C0">参加者アンケートより</p></div>
 </div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
-<div class="card" style="padding:24px;display:flex;flex-direction:column;gap:10px"><p class="gold" style="font-size:40px;font-weight:900;line-height:.7">“</p><h3 style="font-size:17px;color:#15130F">最初の一歩が見えてきた</h3><p style="font-size:14px;color:#655D51">独立したいのに動けなかった壁が、自分の思い込みで作っていたものだと気づけました。</p><p style="font-size:12px;color:#655D51;margin-top:auto">T.K さん／30代・営業チームリーダー</p></div>
-<div class="card" style="padding:24px;display:flex;flex-direction:column;gap:10px"><p class="gold" style="font-size:40px;font-weight:900;line-height:.7">“</p><h3 style="font-size:17px;color:#15130F">方向感を取り戻せた</h3><p style="font-size:14px;color:#655D51">売上は伸びていたのにモヤモヤしていた。本当に目指していた姿を見失っていたと気づきました。</p><p style="font-size:12px;color:#655D51;margin-top:auto">A.M さん／30代・コンサルタント</p></div>
-<div class="card" style="padding:24px;display:flex;flex-direction:column;gap:10px"><p class="gold" style="font-size:40px;font-weight:900;line-height:.7">“</p><h3 style="font-size:17px;color:#15130F">気持ちが楽になった</h3><p style="font-size:14px;color:#655D51">不安の原因が「行動不足」ではなく「前提の歪み」だとわかって、気持ちが楽になりました。</p><p style="font-size:12px;color:#655D51;margin-top:auto">M.T さん／20代・会社員</p></div>
-<div class="card" style="padding:24px;display:flex;flex-direction:column;gap:10px"><p class="gold" style="font-size:40px;font-weight:900;line-height:.7">“</p><h3 style="font-size:17px;color:#15130F">視点がガラッと変わった</h3><p style="font-size:14px;color:#655D51">「本当にやりたいことをやれているか」という問いに、答えられない自分がいました。</p><p style="font-size:12px;color:#655D51;margin-top:auto">Y.N さん／40代・経営者</p></div>
-</div>
+<div class="marquee"><div class="marquee-track">
+<div class="card voice" style="padding:24px;display:flex;flex-direction:column;gap:10px"><p class="gold" style="font-size:40px;font-weight:900;line-height:.7">“</p><h3 style="font-size:17px;color:#15130F">最初の一歩が見えてきた</h3><p style="font-size:14px;color:#655D51">独立したいのに動けなかった壁が、自分の思い込みで作っていたものだと気づけました。</p><p style="font-size:12px;color:#655D51;margin-top:auto">T.K さん／30代・営業チームリーダー</p></div>
+<div class="card voice" style="padding:24px;display:flex;flex-direction:column;gap:10px"><p class="gold" style="font-size:40px;font-weight:900;line-height:.7">“</p><h3 style="font-size:17px;color:#15130F">方向感を取り戻せた</h3><p style="font-size:14px;color:#655D51">売上は伸びていたのにモヤモヤしていた。本当に目指していた姿を見失っていたと気づきました。</p><p style="font-size:12px;color:#655D51;margin-top:auto">A.M さん／30代・コンサルタント</p></div>
+<div class="card voice" style="padding:24px;display:flex;flex-direction:column;gap:10px"><p class="gold" style="font-size:40px;font-weight:900;line-height:.7">“</p><h3 style="font-size:17px;color:#15130F">気持ちが楽になった</h3><p style="font-size:14px;color:#655D51">不安の原因が「行動不足」ではなく「前提の歪み」だとわかって、気持ちが楽になりました。</p><p style="font-size:12px;color:#655D51;margin-top:auto">M.T さん／20代・会社員</p></div>
+<div class="card voice" style="padding:24px;display:flex;flex-direction:column;gap:10px"><p class="gold" style="font-size:40px;font-weight:900;line-height:.7">“</p><h3 style="font-size:17px;color:#15130F">視点がガラッと変わった</h3><p style="font-size:14px;color:#655D51">「本当にやりたいことをやれているか」という問いに、答えられない自分がいました。</p><p style="font-size:12px;color:#655D51;margin-top:auto">Y.N さん／40代・経営者</p></div>
+
+<div class="card voice" aria-hidden="true" style="padding:24px;display:flex;flex-direction:column;gap:10px"><p class="gold" style="font-size:40px;font-weight:900;line-height:.7">“</p><h3 style="font-size:17px;color:#15130F">最初の一歩が見えてきた</h3><p style="font-size:14px;color:#655D51">独立したいのに動けなかった壁が、自分の思い込みで作っていたものだと気づけました。</p><p style="font-size:12px;color:#655D51;margin-top:auto">T.K さん／30代・営業チームリーダー</p></div>
+<div class="card voice" aria-hidden="true" style="padding:24px;display:flex;flex-direction:column;gap:10px"><p class="gold" style="font-size:40px;font-weight:900;line-height:.7">“</p><h3 style="font-size:17px;color:#15130F">方向感を取り戻せた</h3><p style="font-size:14px;color:#655D51">売上は伸びていたのにモヤモヤしていた。本当に目指していた姿を見失っていたと気づきました。</p><p style="font-size:12px;color:#655D51;margin-top:auto">A.M さん／30代・コンサルタント</p></div>
+<div class="card voice" aria-hidden="true" style="padding:24px;display:flex;flex-direction:column;gap:10px"><p class="gold" style="font-size:40px;font-weight:900;line-height:.7">“</p><h3 style="font-size:17px;color:#15130F">気持ちが楽になった</h3><p style="font-size:14px;color:#655D51">不安の原因が「行動不足」ではなく「前提の歪み」だとわかって、気持ちが楽になりました。</p><p style="font-size:12px;color:#655D51;margin-top:auto">M.T さん／20代・会社員</p></div>
+<div class="card voice" aria-hidden="true" style="padding:24px;display:flex;flex-direction:column;gap:10px"><p class="gold" style="font-size:40px;font-weight:900;line-height:.7">“</p><h3 style="font-size:17px;color:#15130F">視点がガラッと変わった</h3><p style="font-size:14px;color:#655D51">「本当にやりたいことをやれているか」という問いに、答えられない自分がいました。</p><p style="font-size:12px;color:#655D51;margin-top:auto">Y.N さん／40代・経営者</p></div>
+</div></div>
 </div>
 </section>
 
@@ -391,7 +360,7 @@
 <div class="sec" style="display:flex;flex-direction:column;gap:48px">
 <div style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center">
 <p class="eyebrow">メッセージ</p>
-<h2 class="h2">代表メッセージ</h2>
+<h2 class="split h2">代表メッセージ</h2>
 </div>
 <div class="card" style="padding:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;align-items:center">
 <div class="ph" style="aspect-ratio:4/5;border-radius:20px;background:linear-gradient(145deg,#F1ECE3,#E6DECF);color:#655D51;box-shadow:14px 14px 0 #EADFC9">
@@ -420,14 +389,14 @@
 
 <section style="background:#fff">
 <div class="sec" style="display:flex;flex-direction:column;gap:44px;max-width:900px">
-<div style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center"><p class="eyebrow">ご質問</p><h2 class="h2">よくある質問</h2></div>
+<div style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center"><p class="eyebrow">ご質問</p><h2 class="split h2">よくある質問</h2></div>
 <div style="display:flex;flex-direction:column;gap:12px">
-<div class="card" style="padding:22px 26px"><h3 style="font-size:17px;color:#15130F"><span style="color:#A8823F;margin-right:10px">Q.</span>セミナーと無料相談、どちらから始めればいいですか？</h3><p style="color:#655D51;font-size:15px;padding-top:8px">まだ迷っている段階ならセミナーへ。他の参加者の変化も見ながら、自分の前提に気づけます。もう具体的に話したいことがある方は、無料相談から始めてください。</p></div>
-<div class="card" style="padding:22px 26px"><h3 style="font-size:17px;color:#15130F"><span style="color:#A8823F;margin-right:10px">Q.</span>料金はいくらですか？</h3><p style="color:#655D51;font-size:15px;padding-top:8px">あなたに必要な支援と期間によって変わるので、個別相談でお伝えします。必要のない支援を足すことはしません。クレジットカードの分割払いにも対応しています。</p></div>
-<div class="card" style="padding:22px 26px"><h3 style="font-size:17px;color:#15130F"><span style="color:#A8823F;margin-right:10px">Q.</span>セミナーに参加していなくても相談できますか？</h3><p style="color:#655D51;font-size:15px;padding-top:8px">できます。LINEから無料相談を申し込めます。</p></div>
-<div class="card" style="padding:22px 26px"><h3 style="font-size:17px;color:#15130F"><span style="color:#A8823F;margin-right:10px">Q.</span>セミナーに参加したら、必ず申し込まないといけませんか？</h3><p style="color:#655D51;font-size:15px;padding-top:8px">いいえ。プランをご提案するのは、本気でやると決めた方にだけです。セミナーだけで帰ってもらって大丈夫です。</p></div>
-<div class="card" style="padding:22px 26px"><h3 style="font-size:17px;color:#15130F"><span style="color:#A8823F;margin-right:10px">Q.</span>転職や独立を考えていなくても大丈夫ですか？</h3><p style="color:#655D51;font-size:15px;padding-top:8px">大丈夫です。会社を辞めることがゴールではありません。今の場所で、今より誇れる自分になる。それも立派な変化です。</p></div>
-<div class="card" style="padding:22px 26px"><h3 style="font-size:17px;color:#15130F"><span style="color:#A8823F;margin-right:10px">Q.</span>オンラインでも受けられますか？</h3><p style="color:#655D51;font-size:15px;padding-top:8px">オンライン中心です。福岡・東京なら、対面でも会えます。</p></div>
+<details class="faq" open><summary><span class="faq-q">Q.</span><span class="faq-t">セミナーと無料相談、どちらから始めればいいですか？</span><span class="faq-ic" aria-hidden="true"></span></summary><div class="faq-a"><p>まだ迷っている段階ならセミナーへ。他の参加者の変化も見ながら、自分の前提に気づけます。もう具体的に話したいことがある方は、無料相談から始めてください。</p></div></details>
+<details class="faq"><summary><span class="faq-q">Q.</span><span class="faq-t">料金はいくらですか？</span><span class="faq-ic" aria-hidden="true"></span></summary><div class="faq-a"><p>あなたに必要な支援と期間によって変わるので、個別相談でお伝えします。必要のない支援を足すことはしません。クレジットカードの分割払いにも対応しています。</p></div></details>
+<details class="faq"><summary><span class="faq-q">Q.</span><span class="faq-t">セミナーに参加していなくても相談できますか？</span><span class="faq-ic" aria-hidden="true"></span></summary><div class="faq-a"><p>できます。LINEから無料相談を申し込めます。</p></div></details>
+<details class="faq"><summary><span class="faq-q">Q.</span><span class="faq-t">セミナーに参加したら、必ず申し込まないといけませんか？</span><span class="faq-ic" aria-hidden="true"></span></summary><div class="faq-a"><p>いいえ。プランをご提案するのは、本気でやると決めた方にだけです。セミナーだけで帰ってもらって大丈夫です。</p></div></details>
+<details class="faq"><summary><span class="faq-q">Q.</span><span class="faq-t">転職や独立を考えていなくても大丈夫ですか？</span><span class="faq-ic" aria-hidden="true"></span></summary><div class="faq-a"><p>大丈夫です。会社を辞めることがゴールではありません。今の場所で、今より誇れる自分になる。それも立派な変化です。</p></div></details>
+<details class="faq"><summary><span class="faq-q">Q.</span><span class="faq-t">オンラインでも受けられますか？</span><span class="faq-ic" aria-hidden="true"></span></summary><div class="faq-a"><p>オンライン中心です。福岡・東京なら、対面でも会えます。</p></div></details>
 </div>
 </div>
 </section>
@@ -464,5 +433,6 @@
 </footer>
 
 </div>
+<div class="float-cta" id="float-cta"><a href="#seminar" data-seminar class="btn-seminar">セミナー</a><a href="#contact" data-line class="cta3d">【無料】LINEで相談 ↗</a></div>
 </body>
 </html>
