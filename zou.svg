@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420">
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9b681d"/><stop offset=".45" stop-color="#f3d59a"/><stop offset="1" stop-color="#b9822b"/></linearGradient>
-<linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A3D63"/><stop offset="1" stop-color="#061B35"/></linearGradient>
-<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#596676"/></marker>
+<linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F2A21"/><stop offset="1" stop-color="#15130F"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#655D51"/></marker>
 <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B9822B"/></marker>
 </defs>
-<circle cx="290" cy="215" r="190" fill="#F7ECD8" opacity=".7"/>
-<ellipse cx="290" cy="372" rx="190" ry="14" fill="#061B35" opacity=".12"/>
+<circle cx="290" cy="215" r="190" fill="#F3E8D2" opacity=".7"/>
+<ellipse cx="290" cy="372" rx="190" ry="14" fill="#15130F" opacity=".12"/>
 <!-- legs -->
-<rect x="222" y="270" width="40" height="100" rx="16" fill="#0D2B4B"/>
-<rect x="282" y="276" width="38" height="94" rx="16" fill="#123A63"/>
-<rect x="350" y="270" width="40" height="100" rx="16" fill="#0D2B4B"/>
-<rect x="404" y="276" width="38" height="94" rx="16" fill="#123A63"/>
+<rect x="222" y="270" width="40" height="100" rx="16" fill="#24201A"/>
+<rect x="282" y="276" width="38" height="94" rx="16" fill="#2B261E"/>
+<rect x="350" y="270" width="40" height="100" rx="16" fill="#24201A"/>
+<rect x="404" y="276" width="38" height="94" rx="16" fill="#2B261E"/>
 <!-- tail -->
-<path d="M452 215 C478 230 482 262 470 286" stroke="#0D2B4B" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M452 215 C478 230 482 262 470 286" stroke="#24201A" stroke-width="7" fill="none" stroke-linecap="round"/>
 <!-- body -->
 <ellipse cx="335" cy="222" rx="125" ry="92" fill="url(#n)"/>
 <!-- head -->
 <circle cx="200" cy="188" r="70" fill="url(#n)"/>
 <!-- ear -->
-<path d="M222 132 C280 120 300 175 282 222 C268 258 228 262 214 236 C200 210 196 150 222 132 Z" fill="#1F4A75"/>
+<path d="M222 132 C280 120 300 175 282 222 C268 258 228 262 214 236 C200 210 196 150 222 132 Z" fill="#3A3328"/>
 <!-- trunk -->
-<path d="M150 214 C128 250 120 290 132 330 C136 342 150 344 156 334 C150 300 156 268 178 238 Z" fill="#0D2B4B"/>
+<path d="M150 214 C128 250 120 290 132 330 C136 342 150 344 156 334 C150 300 156 268 178 238 Z" fill="#24201A"/>
 <!-- tusk + eye -->
-<path d="M160 236 C150 252 140 258 128 258" stroke="#FBFAF7" stroke-width="7" fill="none" stroke-linecap="round"/>
-<circle cx="178" cy="172" r="6" fill="#FBFAF7"/>
+<path d="M160 236 C150 252 140 258 128 258" stroke="#F7F3EC" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="178" cy="172" r="6" fill="#F7F3EC"/>
 <!-- elephant direction arrow (left) -->
-<path d="M150 110 L72 110" stroke="#596676" stroke-width="4" marker-end="url(#ah)"/>
+<path d="M150 110 L72 110" stroke="#655D51" stroke-width="4" marker-end="url(#ah)"/>
 <!-- flea on back -->
 <g transform="translate(372 120)">
 <circle r="15" fill="url(#g)"/>

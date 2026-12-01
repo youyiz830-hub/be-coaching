@@ -1,0 +1,95 @@
+/* =========================================================
+   LUX — アイボリー基調 × 黒とゴールドのアクセント × 明朝
+   style.css の後に読み込む上書き用
+   ========================================================= */
+:root{
+  --ink:#15130F;
+  --ivory:#F7F3EC;
+  --paper:#FFFDF9;
+  --mute:#655D51;
+  --gold:#A8823F;
+  --gold-d:#8C6A35;
+  --gold-l:#E8D3A6;
+  --line:#E2D9C8;
+  --gold-grad:linear-gradient(180deg,#F3E1B6 0%,#D9B877 40%,#B48A47 75%,#8C6A35 100%);
+  --mincho:'Shippori Mincho B1','Noto Serif JP',serif;
+  --num:'Cormorant Garamond','Shippori Mincho B1',serif;
+}
+html,body{background:var(--ivory)}
+body{-webkit-font-smoothing:antialiased}
+::selection{background:rgba(168,130,63,.25)}
+
+/* ---------- 文字 ---------- */
+.serif,.h2,h1,.layer-q{font-family:var(--mincho)!important;font-weight:800!important;letter-spacing:.04em}
+.h2{line-height:1.6}
+.gold{background:var(--gold-grad)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+.mark{background:linear-gradient(transparent 70%,rgba(217,184,119,.55) 70%)!important}
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font-weight:700!important;letter-spacing:.3em!important;color:var(--gold-d)!important}
+.eyebrow::before,.eyebrow::after{content:"";width:22px;height:1px;background:currentColor;opacity:.6}
+
+/* セクションの区切り：細い線 */
+section{position:relative}
+section+section::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(1120px,88%);height:1px;background:linear-gradient(90deg,transparent,var(--line) 20%,var(--line) 80%,transparent)}
+section.after-hero::before{display:none}
+
+/* ---------- 面 ---------- */
+.card{border-radius:6px!important;border-color:var(--line)!important;box-shadow:0 18px 40px rgba(26,23,18,.06)!important}
+
+/* ---------- ボタン ---------- */
+.cta3d{background:var(--gold-grad)!important;color:var(--ink)!important;border-radius:3px!important;box-shadow:0 10px 26px rgba(140,106,53,.25)!important;letter-spacing:.06em;transition:filter .2s,transform .2s}
+.cta3d:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.btn-seminar{background:transparent!important;color:var(--ink)!important;border:1px solid var(--ink)!important;border-radius:3px!important;box-shadow:none!important;letter-spacing:.06em}
+.btn-seminar:hover{background:var(--ink)!important;color:var(--gold-l)!important}
+.btn-seminar.on-dark{color:#fff!important;border-color:rgba(232,211,166,.7)!important}
+.btn-seminar.on-dark:hover{background:rgba(232,211,166,.12)!important;color:#fff!important}
+
+/* ---------- ヘッダー ---------- */
+header{border-radius:6px!important;background:rgba(255,253,249,.9)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+header>div:first-child>span:first-child{font-family:var(--mincho);letter-spacing:.08em}
+header .head-btn[data-line]{background:var(--ink)!important;color:var(--gold-l)!important;border-radius:3px!important}
+
+/* ---------- ファーストビュー ---------- */
+.hero-lux{margin-top:-80px;padding-top:80px;background:radial-gradient(circle at 8% 12%,rgba(217,184,119,.22),transparent 34%),linear-gradient(180deg,#FBF8F2 0%,var(--ivory) 100%)}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:56px;align-items:center;padding-top:110px!important;padding-bottom:80px!important}
+.hero-lead{display:inline-flex;align-items:center;gap:14px;font-size:14px;font-weight:700;letter-spacing:.24em;color:var(--gold-d)}
+.hero-lead::before{content:"";width:28px;height:1px;background:currentColor}
+.hero-copy h1{font-size:clamp(32px,4vw,54px)!important;line-height:1.45!important;color:var(--ink)!important}
+.hero-photo{margin:0;position:relative}
+.hero-photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);border-radius:4px}
+.hero-photo img{position:relative;display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:42% 20%;border-radius:4px;box-shadow:0 30px 60px rgba(26,23,18,.22)}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:36px;padding-top:96px!important;padding-bottom:40px!important}
+  .hero-photo{order:-1;max-width:420px;width:calc(100% - 18px)}
+  .hero-photo img{aspect-ratio:5/4;object-position:38% 15%}
+  .hero-lead{font-size:12px;letter-spacing:.14em}
+}
+
+/* ---------- 悩みの選択 ---------- */
+.layer-box{border-radius:6px!important}
+.layer-tab{border-radius:4px!important}
+
+/* ---------- ゾウとノミ ---------- */
+.zou-wrap{width:100%;max-width:480px}
+
+/* ---------- 写真 ---------- */
+.photo-frame{margin:0;position:relative}
+.photo-frame img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 24px 50px rgba(26,23,18,.18)}
+.photo-frame figcaption{margin-top:12px;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--mute);text-align:right}
+
+/* セミナー案内：横長の写真 */
+.seminar-band{margin:0;width:100%;height:clamp(200px,30vw,340px);overflow:hidden;border-radius:6px;position:relative}
+.seminar-band img{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block}
+
+/* 最後の申し込み：写真の黒カード */
+.contact-lux>div{background:linear-gradient(180deg,rgba(21,19,15,.72),rgba(21,19,15,.9)),url(photo-stage.jpg) center 40%/cover no-repeat!important;border-radius:6px!important}
+.contact-lux>div>div[aria-hidden]{display:none}
+
+/* ---------- 数字 ---------- */
+section p[style*="font-size:44px"]{font-family:var(--num)!important;font-weight:600!important;font-size:54px!important}
+section p[style*="font-size:44px"] span:last-child{font-family:var(--mincho)}
+.f4-n{font-family:var(--num)!important}
+
+/* ---------- タグ・ゴール ---------- */
+.svc-tag.dark{background:var(--gold-grad)!important;color:var(--ink)!important}
+.goal-label{background:var(--gold-grad)!important;color:var(--ink)!important;letter-spacing:.3em!important}
+.goal-text{font-family:var(--mincho)}
