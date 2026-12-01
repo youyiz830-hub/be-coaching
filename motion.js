@@ -52,7 +52,7 @@
     const dots = sl.querySelector('.sl-dots');
     slides.forEach((_, k) => { const d = document.createElement('button'); d.type = 'button'; d.setAttribute('aria-label', `事例${k + 1}`); d.addEventListener('click', () => go(k)); dots.appendChild(d); });
     let cur = 0, timer;
-    const go = (k) => { cur = (k + slides.length) % slides.length; track.scrollTo({ left: slides[cur].offsetLeft - track.offsetLeft - (track.clientWidth - slides[cur].clientWidth) / 2, behavior: 'smooth' }); mark(); restart(); };
+    const go = (k) => { cur = (k + slides.length) % slides.length; const center = innerWidth <= 760; const pad = parseFloat(getComputedStyle(track).paddingLeft); track.scrollTo({ left: center ? slides[cur].offsetLeft - track.offsetLeft - (track.clientWidth - slides[cur].clientWidth) / 2 : slides[cur].offsetLeft - track.offsetLeft - pad, behavior: 'smooth' }); mark(); restart(); };
     const mark = () => { [...dots.children].forEach((d, k) => d.classList.toggle('on', k === cur)); slides.forEach((s, k) => s.classList.toggle('cur', k === cur)); };
     const restart = () => { clearInterval(timer); if (!reduce) timer = setInterval(() => go(cur + 1), 5500); };
     sl.querySelector('.sl-prev').addEventListener('click', () => go(cur - 1));
