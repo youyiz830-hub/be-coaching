@@ -239,3 +239,28 @@ header .head-btn[data-line]::after{background:linear-gradient(100deg,transparent
 .ev-list .ev-body span{font-size:12px!important;color:#CFC6B6!important;font-weight:500!important}
 .ev-list .ev-body b{font-size:15px!important;color:#fff!important}
 .ev-list .ev-go{color:var(--ink)!important;font-size:13px!important;font-weight:700!important}
+
+/* ---------- お客様の声：タイトル・丸型の数字 ---------- */
+.voice-title{font-size:clamp(34px,4.4vw,52px)!important;letter-spacing:.12em!important}
+.voice-sub{font-family:var(--mincho);font-weight:700;font-size:clamp(15px,1.6vw,18px);color:var(--mute);letter-spacing:.06em}
+@property --p{syntax:'<number>';inherits:true;initial-value:0}
+.stat-row{display:flex;justify-content:center;gap:clamp(12px,4vw,56px);flex-wrap:nowrap}
+.stat{--p:0;position:relative;width:clamp(104px,24vw,200px);aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center;background:radial-gradient(circle at 50% 35%,#2A251D,#14120F 70%);color:#fff;box-shadow:0 20px 40px rgba(26,23,18,.18);transition:--p 1.6s cubic-bezier(.2,.8,.2,1)}
+.stat::before{content:"";position:absolute;inset:-6px;border-radius:50%;background:conic-gradient(#D9B877 calc(var(--p)*1%),rgba(217,184,119,.18) 0);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px))}
+.stat-row.in .stat{--p:var(--to)}
+.stat-l{font-size:clamp(10px,1.2vw,13px);font-weight:700;color:var(--gold-l);line-height:1.3;padding:0 10px}
+.stat-n{font-family:var(--num);font-weight:600;font-size:clamp(34px,5vw,60px);line-height:1.05;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat-n small{font-size:.38em;margin-left:2px}
+.stat-s{font-size:clamp(9px,1vw,11px);color:#BDB3A2}
+@media (prefers-reduced-motion:reduce){.stat{--p:var(--to)}}
+
+/* 声のカード：見出しを大きく */
+.voice{display:flex!important}
+.voice h3{font-family:var(--mincho);font-size:19px!important;line-height:1.5}
+
+/* 変化の事例：小見出し */
+.story-wrap{display:flex;flex-direction:column;gap:22px;margin-top:10px}
+.story-head{display:flex;align-items:center;gap:18px}
+.story-head span{flex:1;height:1px;background:var(--line)}
+.story-head p{font-family:var(--mincho);font-weight:800;font-size:clamp(20px,2.4vw,26px);color:var(--ink);text-align:center;display:flex;flex-direction:column;gap:4px}
+.story-head small{font-family:'Noto Sans JP',sans-serif;font-size:13px;font-weight:700;color:var(--gold-d);letter-spacing:.08em}
