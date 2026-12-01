@@ -210,3 +210,10 @@ header .head-btn[data-line]::after{background:linear-gradient(100deg,transparent
   .has-bg .hero-inner{min-height:0;padding-top:calc(min(112vw,540px) - 110px)!important}
 }
 @media (prefers-reduced-motion:reduce){.hero-bg img{animation:none}}
+
+/* ---------- 写真の差し替え（高画質） ---------- */
+.hero-bg img{object-position:40% 30%}
+@media (max-width:900px){.hero-bg img{object-position:50% 0%}}
+.stance-photo{background:linear-gradient(180deg,rgba(21,19,15,.93) 0%,rgba(21,19,15,.8) 45%,rgba(21,19,15,.95) 100%),url(photo-together.jpg) center 30%/cover no-repeat!important}
+.contact-lux>div{background:linear-gradient(180deg,rgba(21,19,15,.68),rgba(21,19,15,.9)),url(photo-hall.jpg) center 35%/cover no-repeat!important}
+.seminar-band img{object-position:center 40%}
