@@ -105,3 +105,19 @@ document.querySelectorAll('[data-to-schedule]').forEach((a) => a.addEventListene
   box.scrollIntoView({ behavior: 'smooth', block: 'center' });
   box.classList.remove('flash'); void box.offsetWidth; box.classList.add('flash');
 }));
+
+// 更新・戻る操作でも必ずファーストビューから（URLに #〜 を残さない）
+(() => {
+  const toTop = () => window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+  addEventListener('load', toTop);
+  addEventListener('pageshow', (e) => { if (e.persisted) toTop(); });
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || a.hasAttribute('data-to-schedule') || e.defaultPrevented) return;
+    const id = a.getAttribute('href').slice(1);
+    const t = id && document.getElementById(id);
+    if (!t) return;
+    e.preventDefault();
+    t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+})();
