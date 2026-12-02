@@ -308,3 +308,6 @@ header .head-btn[data-line]::after{background:linear-gradient(100deg,transparent
 .ib-inner::before{margin-bottom:clamp(20px,3vw,30px)}
 .ib-inner::after{margin-top:clamp(20px,3vw,30px)}
 .ib-sub{font-family:var(--mincho);font-weight:700;font-size:clamp(20px,2.8vw,32px);color:#E6DED0;letter-spacing:.08em;margin-top:clamp(6px,1vw,12px)}
+.hero-lead{align-items:flex-start;line-height:1.7}
+.hero-lead::before{margin-top:.85em;flex:0 0 28px}
+.hero-lead{font-size:clamp(14px,1.35vw,17px)!important;letter-spacing:.16em!important;color:var(--gold-d)!important}
