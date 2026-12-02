@@ -12,6 +12,7 @@
           const frag = document.createDocumentFragment();
           [...n.textContent].forEach((ch) => {
             if (ch === '\n') return;
+            if (ch === '\u200b') { frag.appendChild(document.createTextNode(ch)); return; }
             const sp = document.createElement('span');
             sp.className = 'ch'; sp.textContent = ch; sp.style.setProperty('--i', i++);
             frag.appendChild(sp);

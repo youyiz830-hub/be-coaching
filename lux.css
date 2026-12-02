@@ -319,3 +319,35 @@ header .head-btn[data-line]::after{background:linear-gradient(100deg,transparent
 @media (max-width:900px){.hero-badge{font-size:15px;padding:10px 16px}}
 @media (prefers-reduced-motion:reduce){.hero-badge::after{animation:none}}
 .hero-badge{flex-direction:column;align-items:flex-start;width:fit-content;max-width:100%}
+
+/* ---------- 変化の事例：明るいデザイン ---------- */
+.case-now{background:linear-gradient(180deg,#FBF5E8,#F6ECD6)!important;border:1px solid rgba(168,130,63,.35);border-left:3px solid var(--gold)}
+.case-now span{color:var(--gold-d)!important}
+.case-now p{color:var(--ink)!important;font-size:16px!important}
+.case-arrow{height:22px;margin:-2px 0!important;position:relative}
+.case-arrow::before{content:"";position:absolute;left:50%;top:2px;width:12px;height:12px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:translateX(-50%) rotate(45deg)}
+.case-num{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:2px 0 2px}
+.case-num b{font-family:var(--num);font-weight:600;font-size:40px;line-height:1.05;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.01em}
+.case-num small{font-size:12px;font-weight:700;color:var(--gold-d);letter-spacing:.06em}
+
+/* ---------- 携帯：バッジを中央に ---------- */
+@media (max-width:900px){
+  .hero-badge{align-self:center!important;align-items:center!important;text-align:center;border-left:0!important;border-top:2px solid #D9B877;border-bottom:2px solid #D9B877;padding:12px 18px!important}
+}
+
+/* ---------- 改行：文節の区切り（ゼロ幅スペース）でだけ折り返す ---------- */
+body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
+/* 1文字ずつ出す演出は inline のまま動かす（改行位置を崩さないため） */
+.js .split .ch{display:inline!important;position:relative;top:.45em;transform:none!important;transition:opacity .7s,top .8s cubic-bezier(.2,.8,.2,1),filter .7s;transition-delay:calc(var(--i) * 28ms)}
+.js .split.in .ch{top:0}
+.nw,.svc-tag,.case-num b,.ev-date{white-space:nowrap}
+.case-num b{font-size:clamp(32px,9vw,40px)}
+/* 携帯：セミナー日程は「日付 → 内容 → ボタン」を縦に並べて読みやすく */
+@media (max-width:560px){
+  .ev{grid-template-columns:1fr!important;gap:8px!important;padding:16px!important}
+  .ev-date{font-size:26px!important}
+  .ev-go{grid-column:auto!important;margin-top:4px}
+}
+.contact-lux>div{background:linear-gradient(180deg,rgba(21,19,15,.8),rgba(21,19,15,.94)),url(photo-hall.jpg) center 35%/cover no-repeat!important}
+.ev-list .ev-body b .nw{font-size:inherit!important;color:inherit!important;font-weight:inherit!important}
+@media (max-width:560px){.slide.case{padding:20px 16px!important}.case-before,.case-now{padding:14px!important}}
