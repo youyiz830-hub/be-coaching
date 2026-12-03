@@ -19,9 +19,12 @@ header{display:flex;align-items:center;justify-content:space-between;padding:4px
 .meta{font-size:12px;font-weight:700;color:var(--gold-d);letter-spacing:.08em}
 .hero{background:linear-gradient(180deg,#1C1915,#15130F);color:#fff;border-radius:8px;padding:26px 22px;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;inset:8px;border:1px solid rgba(232,211,166,.35);border-radius:4px;pointer-events:none}
-.hero small{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--gold-l)}
-.hero h1{font-family:var(--mincho);font-weight:800;font-size:28px;line-height:1.45;margin:8px 0 10px;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{font-size:14px;color:#E6DED0}
+.hero .lead{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--gold-l)}
+.hero .lead::before{content:"";width:22px;height:1px;background:var(--gold-l)}
+.hero h1{font-family:var(--mincho);font-weight:800;font-size:clamp(22px,7.2vw,30px);line-height:1.5;letter-spacing:.02em;font-feature-settings:"palt";margin:12px 0 14px;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:14px;line-height:1.85;color:#E6DED0}
+.hero h1 span,.nw{white-space:nowrap}
+.hero h1 .s{font-size:.72em;display:block;letter-spacing:.06em}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .chips span{font-size:12px;font-weight:700;border:1px solid rgba(232,211,166,.5);color:var(--gold-l);border-radius:3px;padding:3px 10px}
 .progress{display:flex;gap:6px;margin:22px 0 8px}
@@ -87,6 +90,8 @@ input[type=text]:focus{outline:2px solid var(--gold-l);border-color:var(--gold)}
 .done h2{font-family:var(--mincho);font-size:24px;margin-bottom:10px}
 .done p{font-size:14px;color:var(--mute)}
 .done a{display:inline-block;margin-top:16px;color:var(--gold-d);font-weight:700}
+@media (max-width:380px){.summary div{grid-template-columns:1fr;gap:2px}}
+@media (max-width:350px){.opt{font-size:14.5px;padding:14px 12px;gap:10px}.q{font-size:20px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
@@ -95,10 +100,10 @@ input[type=text]:focus{outline:2px solid var(--gold-l);border-color:var(--gold)}
 <header><a class="brand" href="./">Be-Buddy</a><span class="meta">無料相談のお申し込み</span></header>
 
 <section class="hero">
-<small>FREE CONSULTATION</small>
-<h1>あなたの「叶えたい未来」から、一緒に考えます。</h1>
-<p>かんたんな質問に答えて、希望の日時を選んでください。内容を確認して、担当のコーチからLINEでご連絡します。</p>
-<div class="chips"><span>無料</span><span>30分</span><span>オンライン</span><span>約1分で完了</span></div>
+<p class="lead">30分の​無料相談</p>
+<h1><span class="s">あなたの</span><span>​「叶えたい​未来」から、</span><br><span>一緒に​考えます。</span></h1>
+<p><span class="nw">かんたんな​質問に​答えて、</span><wbr><span class="nw">希望の​日時を​選ぶだけ。</span><br><span class="nw">担当の​コーチから、</span><wbr><span class="nw">LINEで​ご連絡します。</span></p>
+<div class="chips"><span>オンライン</span><span>入力は約1分</span></div>
 </section>
 
 <div class="progress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
@@ -107,71 +112,71 @@ input[type=text]:focus{outline:2px solid var(--gold-l);border-color:var(--gold)}
 <!-- 1 -->
 <section class="step" data-key="who">
 <p class="q-no">質問 1 / 4</p>
-<h2 class="q">今のあなたに、いちばん近いのは？</h2>
+<h2 class="q">今の​あなたに、​いちばん​近いのは？</h2>
 <div class="opts">
-<button type="button" class="opt" data-v="会社員・個人">会社員・個人で働いている</button>
-<button type="button" class="opt" data-v="マネージャー・リーダー">マネージャー・リーダー</button>
-<button type="button" class="opt" data-v="経営者・事業責任者">経営者・事業責任者</button>
-<button type="button" class="opt" data-v="フリーランス・個人事業主">フリーランス・個人事業主</button>
-<button type="button" class="opt" data-v="学生・その他">学生・その他</button>
+<button type="button" class="opt" data-v="会社員・個人"><span class="t">会社員・個人で​働いている</span></button>
+<button type="button" class="opt" data-v="マネージャー・リーダー"><span class="t">マネージャー・リーダー</span></button>
+<button type="button" class="opt" data-v="経営者・事業責任者"><span class="t">経営者・事業責任者</span></button>
+<button type="button" class="opt" data-v="フリーランス・個人事業主"><span class="t">フリーランス・個人事業主</span></button>
+<button type="button" class="opt" data-v="学生・その他"><span class="t">学生・​その​他</span></button>
 </div>
 </section>
 
 <!-- 2 -->
 <section class="step multi" data-key="worry" data-multi="1">
 <p class="q-no">質問 2 / 4</p>
-<h2 class="q">いま、いちばん気になっていることは？</h2>
-<p class="hint">当てはまるものを、いくつでも選んでください。</p>
+<h2 class="q">いま、​いちばん気に​なっている​ことは？</h2>
+<p class="hint">当ては​まる​ものを、​いくつでも​選んでください。</p>
 <div class="opts">
-<button type="button" class="opt" data-v="自分の強み・やりたいことが分からない">自分の強み・やりたいことが分からない</button>
-<button type="button" class="opt" data-v="転職・独立・副業">転職・独立・副業について</button>
-<button type="button" class="opt" data-v="収入・売上を伸ばしたい">収入・売上を伸ばしたい</button>
-<button type="button" class="opt" data-v="チーム・マネジメント">チームやマネジメントのこと</button>
-<button type="button" class="opt" data-v="組織づくり・人材育成">組織づくり・人材育成のこと</button>
-<button type="button" class="opt" data-v="コーチになりたい">コーチ・組織コーチになりたい</button>
-<button type="button" class="opt" data-v="まだうまく言葉にできない">まだうまく言葉にできない</button>
+<button type="button" class="opt" data-v="自分の強み・やりたいことが分からない"><span class="t"><span class="nw">自分の強み・</span><wbr><span class="nw">やりたいことが</span><wbr><span class="nw">分からない</span></span></button>
+<button type="button" class="opt" data-v="転職・独立・副業"><span class="t">転職・独立・副業に​ついて</span></button>
+<button type="button" class="opt" data-v="収入・売上を伸ばしたい"><span class="t">収入・売上を​伸ばしたい</span></button>
+<button type="button" class="opt" data-v="チーム・マネジメント"><span class="t">チームや​マネジメントの​こと</span></button>
+<button type="button" class="opt" data-v="組織づくり・人材育成"><span class="t">組織づくり・人材育成の​こと</span></button>
+<button type="button" class="opt" data-v="コーチになりたい"><span class="t">コーチ・組織コーチに​なりたい</span></button>
+<button type="button" class="opt" data-v="まだうまく言葉にできない"><span class="t"><span class="nw">まだうまく</span><wbr><span class="nw">言葉にできない</span></span></button>
 </div>
 </section>
 
 <!-- 3 -->
 <section class="step" data-key="seminar">
 <p class="q-no">質問 3 / 4</p>
-<h2 class="q">Be-Buddyのセミナーに、参加したことはありますか？</h2>
+<h2 class="q">Be-Buddyの​セミナーに、​参加した​ことは​ありますか？</h2>
 <div class="opts">
-<button type="button" class="opt" data-v="参加したことがある">参加したことがある</button>
-<button type="button" class="opt" data-v="これから参加する予定">これから参加する予定</button>
-<button type="button" class="opt" data-v="まだ参加していない">まだ参加していない</button>
+<button type="button" class="opt" data-v="参加したことがある"><span class="t">参加した​ことがある</span></button>
+<button type="button" class="opt" data-v="これから参加する予定"><span class="t">これから​参加する​予定</span></button>
+<button type="button" class="opt" data-v="まだ参加していない"><span class="t">まだ​参加していない</span></button>
 </div>
 </section>
 
 <!-- 4 -->
 <section class="step" data-key="dates">
 <p class="q-no">質問 4 / 4</p>
-<h2 class="q">ご希望の日時を選んでください</h2>
-<p class="hint">第3希望まで選べます（1つでも大丈夫です）。日付を選んでから、時間帯を選んでください。</p>
+<h2 class="q">ご希望の​日時を​選んでください</h2>
+<p class="hint"><span class="nw">日付を選んでから、</span><wbr><span class="nw">時間帯を選んでください。</span><br><span class="nw">第3希望まで選べます</span><wbr><span class="nw">（1つでもOK）。</span></p>
 <div class="days" id="days"></div>
 <div class="slots" id="slots"></div>
-<div class="picked"><p>選んだ日時</p><ol id="picked"></ol></div>
+<div class="picked"><p>選んだ​日​時</p><ol id="picked"></ol></div>
 </section>
 
 <!-- 5 -->
 <section class="step" data-key="name">
 <p class="q-no">最後に</p>
-<h2 class="q">お名前（ニックネームでもOK）と、伝えておきたいこと</h2>
-<p class="hint">伝えておきたいことは、なくても大丈夫です。</p>
+<h2 class="q">お名前と、​伝えておきたい​こと</h2>
+<p class="hint"><span class="nw">お名前は、</span><wbr><span class="nw">ニックネームでも大丈夫です。</span><br><span class="nw">伝えておきたいことは、</span><wbr><span class="nw">なくてもかまいません。</span></p>
 <input type="text" id="nm" placeholder="お名前（例：なかむら）" autocomplete="nickname" maxlength="30">
 <input type="text" id="memo" placeholder="伝えておきたいこと（任意）" maxlength="120" style="margin-top:10px">
 <div style="margin-top:22px">
-<p class="q-no" style="margin:0 0 8px">送信する内容</p>
+<p class="q-no" style="margin:0 0 8px">送信する​内容</p>
 <dl class="summary" id="summary"></dl>
-<p class="note">「LINEで送る」を押すと、この内容が入った状態でBe-BuddyとのLINEのトーク画面が開きます。そのまま送信してください。</p>
+<p class="note">「LINEで​送る」を​押すと、​この​内容が​入った​状態で​Be-Buddyとの​LINEの​トーク画面が​開きます。​そのまま​送信してください。</p>
 </div>
 </section>
 </form>
 
 <section class="done" id="done" hidden>
-<h2>LINEのトーク画面を開きました</h2>
-<p>入力済みのメッセージを、そのまま送信してください。<br>内容を確認して、担当のコーチからご連絡します。</p>
+<h2>LINEの​トーク画面を​開きました</h2>
+<p>入力済みの​メッセージを、​そのまま​送信してください。<br>内容を​確認して、​担当の​コーチから​ご連絡します。</p>
 <a href="#" id="again">LINEが開かなかった場合はこちら</a>
 </section>
 </div>
@@ -227,7 +232,7 @@ input[type=text]:focus{outline:2px solid var(--gold-l);border-color:var(--gold)}
   }
   function drawSlots() {
     slotsEl.innerHTML = '';
-    if (!curDay) { slotsEl.innerHTML = '<p class="hint" style="grid-column:1/-1;margin:4px 0 0">↑ まず日付を選んでください</p>'; return; }
+    if (!curDay) { slotsEl.innerHTML = '<p class="hint" style="grid-column:1/-1;margin:4px 0 0">↑ まず​日付を​選んでください</p>'; return; }
     SLOT_TIMES.forEach((t) => {
       const v = `${curDay} ${t}`, b = document.createElement('button'); b.type = 'button'; b.className = 'slot'; b.textContent = t;
       const on = ans.dates.includes(v); b.classList.toggle('sel', on);
@@ -240,7 +245,7 @@ input[type=text]:focus{outline:2px solid var(--gold-l);border-color:var(--gold)}
     });
   }
   function drawPicked() {
-    pickedEl.innerHTML = ans.dates.length ? '' : '<li class="none">まだ選んでいません</li>';
+    pickedEl.innerHTML = ans.dates.length ? '' : '<li class="none">まだ​選んでいません</li>';
     ans.dates.forEach((v, i) => {
       const li = document.createElement('li'); li.innerHTML = `<span><em>第${i + 1}希望</em>${v}</span>`;
       const x = document.createElement('button'); x.type = 'button'; x.textContent = '取り消す';
