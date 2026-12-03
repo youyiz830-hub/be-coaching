@@ -1,5 +1,5 @@
 // 公式LINEのURLをここに設定すると、すべての「無料相談」ボタンのリンク先に反映されます
-const LINE_URL = '';
+const LINE_URL = 'https://line.me/R/ti/p/@258gbuss';
 // セミナー申込ページのURLをここに設定すると、すべての「セミナーに参加する」ボタンに反映されます
 const SEMINAR_URL = 'https://seminar-lp-eight.vercel.app/offline.html?v=3';
 
