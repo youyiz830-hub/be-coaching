@@ -110,7 +110,16 @@ document.querySelectorAll('[data-to-schedule]').forEach((a) => a.addEventListene
 // 更新・戻る操作でも必ずファーストビューから（URLに #〜 を残さない）
 (() => {
   const toTop = () => window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
-  addEventListener('load', toTop);
+  const go = window.__GO__ && document.getElementById(window.__GO__);
+  if (go) {
+    addEventListener('load', () => setTimeout(() => {
+      const box = window.__GO__ === 'schedule' ? go.parentElement : go;
+      box.scrollIntoView({ behavior: 'smooth', block: window.__GO__ === 'schedule' ? 'center' : 'start' });
+      if (window.__GO__ === 'schedule') { box.classList.remove('flash'); void box.offsetWidth; box.classList.add('flash'); }
+    }, 300));
+  } else {
+    addEventListener('load', toTop);
+  }
   addEventListener('pageshow', (e) => { if (e.persisted) toTop(); });
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a[href^="#"]');

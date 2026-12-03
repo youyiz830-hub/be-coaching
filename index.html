@@ -16,6 +16,8 @@
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 if (location.hash) history.replaceState(null, '', location.pathname + location.search);
 window.scrollTo(0, 0);
+/* LINEなどから ?go=セクションID で開いたときだけ、そのセクションへ移動する */
+window.__GO__ = new URLSearchParams(location.search).get('go');
 </script>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="lux.css">
