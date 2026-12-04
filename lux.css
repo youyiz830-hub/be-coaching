@@ -372,3 +372,12 @@ body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
 .model-num small{font-size:12px;font-weight:700;color:var(--mute)}
 .model-note{font-size:12px;color:#8F877A;text-align:center;line-height:1.7}
 @media (max-width:760px){.slide.model{flex:0 0 84%!important;scroll-snap-align:center!important;padding:20px 16px!important}}
+
+/* セミナーの開催形式（オンライン／会場）を一目で見分けるラベル */
+.ev-list .ev-body .ev-fmt{display:inline-flex!important;align-items:center;gap:6px;align-self:flex-start;font-size:11.5px!important;font-weight:700!important;letter-spacing:.06em;line-height:1;padding:5px 9px 5px 8px;border-radius:999px;white-space:nowrap}
+.ev-list .ev-body .ev-fmt::before{content:"";width:12px;height:12px;flex:0 0 12px;background:currentColor;-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+.ev-list .ev-body .ev-fmt.online{color:#BFE8CF!important;background:rgba(6,199,85,.14);border:1px solid rgba(110,214,150,.55);
+  --ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2' y='4' width='20' height='13' rx='2'/%3E%3Cpath d='M8 21h8M12 17v4'/%3E%3C/svg%3E")}
+.ev-list .ev-body .ev-fmt.venue{color:#15130F!important;background:var(--gold-grad);border:1px solid #E8D3A6;
+  --ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22s7-6.1 7-12a7 7 0 0 0-14 0c0 5.9 7 12 7 12z'/%3E%3Ccircle cx='12' cy='10' r='2.6'/%3E%3C/svg%3E")}
+@media (min-width:561px){.ev-list .ev{grid-template-columns:112px 1fr auto!important}}
