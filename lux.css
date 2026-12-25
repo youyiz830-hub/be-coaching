@@ -390,3 +390,9 @@ body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
 @media (prefers-reduced-motion:reduce){.ev-list .ev-seat::before{animation:none}}
 .ev-list .ev-date .ev-seat{vertical-align:middle;margin-left:10px;position:relative;top:-3px}
 @media (min-width:561px){.ev-list .ev-date .ev-seat{display:flex!important;width:max-content;margin:12px 0 0;top:0}}
+
+/* 事前・アフターセッションへの導線 */
+.sess-link{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;color:#F7F3EC;font-weight:700;font-size:15px;border:1px solid rgba(232,211,166,.45);border-radius:10px;padding:14px 16px;transition:background .2s}
+.sess-link:hover{background:rgba(232,211,166,.08)}
+.sess-link small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:#E8D3A6;margin-bottom:2px}
+.sess-link span[aria-hidden]{color:#E8D3A6;font-size:18px}
